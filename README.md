@@ -128,7 +128,7 @@ An AI-powered study platform designed to generate structured exam notes, diagram
 
 [View repository overview](https://github.com/HarshithhKumar/PrepPilot-AI)
 
-<sub>Repository note: the application source files are not currently published, so the implementation cannot yet be independently reviewed from GitHub.</sub>
+<sub>Repository note: the client and server source code are available in the public repository.</sub>
 
 ---
 
@@ -225,7 +225,7 @@ A deep-learning project that classifies six physical activities using accelerome
     </td>
     <td width="50%" valign="top">
       <strong>Developer tools and deployment</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel, docker" alt="Git, GitHub, VS Code, Postman, Vercel, Docker" /><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,docker" alt="Git, GitHub, VS Code, Postman, Vercel, Docker" /><br/>
       <img src="https://img.shields.io/badge/Render-60A5FA?style=flat&logo=render&logoColor=black" alt="Render" />
     </td>
   </tr>
